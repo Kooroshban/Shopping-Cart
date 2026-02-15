@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@theme{
+  --color-bg-light:#1e293b;
+  --color-bg-dark:#0f172a;
+  --color-bg-btn:#3b82f6;
+  --color-text-blue:#60a5fa;
+  --color-text-pink:#fca5a5;
+  --color-bg-red:#7f1d1d;
+  --color-border:#334155;
+  --color-border-buttom:#334155;
+  --color-text-price:#94a3b8;
+  --color-text-silver:#f1f5f9;
+
+
+}
+body{
+ font-family: system-ui, sans-serif;
+}
+.shadow-costume{
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}

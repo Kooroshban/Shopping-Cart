@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>shopping-cart</title>
+  </head>
+  <body class="bg-bg-dark h-screen py-10 px-5 flex items-center justify-center">
+    <div class="rounded-2xl p-7.5 shadow-costume w-200 bg-bg-light text-white">
+      <header
+        class="flex justify-between border-b-2 border-b-border-buttom items-center pb-5 mb-7.5"
+      >
+        <h1 class="text-text-blue">Shopping Cart</h1>
+        <span class="text-[14px] text-text-price" id="">items</span>
+      </header>
+      <main class="flex flex-col gap-5 mb-7.5">
+        <!--todo 1st section -->
+        <div
+          id="headphones"
+          class="flex gap-5.25 p-5 rounded-xl border border-border bg-bg-dark items-center"
+        >
+          <img
+            class="w-25 h-25 rounded-lg"
+            src="./public/Wireless_Headphones.jfif"
+            alt="Wireless Headphones"
+          />
+          <!-- ------------------ -->
+          <!--? name & price items -->
+          <div class="flex-1">
+            <h3 class="text-lg text-text-silver font-bold mb-2">
+              Wireless Headphones
+            </h3>
+            <p id="price_of_hedset" class="text-text-price text-[14px]">
+              $99.99
+            </p>
+          </div>
+          <!-- ----------------- -->
+          <!--? increase & decrease section -->
+          <div
+            class="flex items-center gap-3 p-2 rounded-lg bg-bg-light border border-border"
+          >
+            <!--? decrease price btn -->
+            <button
+              id="decrease_btn"
+              class="w-8 h-8 bg-bg-btn text-white rounded-md cursor-pointer font-semibold transition duration-200"
+            >
+              <i class="fa-solid fa-minus"></i>
+            </button>
+            <!-- ? show the number of items -->
+            <span
+              id="number_of_items"
+              class="text-center text-text-silver font-semibold min-w-9.75"
+              >1</span
+            >
+            <!--? increase price btn -->
+            <button
+              id="increase_btn"
+              class="w-8 h-8 bg-bg-btn text-white rounded-md cursor-pointer font-semibold transition duration-200"
+            >
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <!-- ? the totale price section -->
+          <div
+            id="totale_price"
+            class="text-text-blue text-lg font-bold text-right min-w-20"
+          >
+            $99.99
+          </div>
+          <!-- ---------------- -->
+          <!-- ! the remove btn  -->
+          <button
+            id="remove_btn"
+            class="bg-bg-red w-9 h-9 text-text-pink rounded-lg cursor-pointer text-2xl font-semibold"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <!--todo 2nd section -->
+        <div
+          id="watch"
+          class="flex gap-5.25 p-5 rounded-xl border border-border bg-bg-dark items-center"
+        >
+          <img
+            class="w-25 h-25 rounded-lg"
+            src="./public/Smart_Watch.jfif"
+            alt="Wireless Headphones"
+          />
+          <!-- ------------------ -->
+          <!--? name & price items -->
+          <div class="flex-1">
+            <h3 class="text-lg text-text-silver font-bold mb-2">Smart Watch</h3>
+            <p id="price_of_watch" class="text-text-price text-[14px]">
+              $199.99
+            </p>
+          </div>
+          <!-- ----------------- -->
+          <!--? increase & decrease section -->
+          <div
+            class="flex items-center gap-3 p-2 rounded-lg bg-bg-light border border-border"
+          >
+            <!--? decrease price btn -->
+            <button
+              id="decrease_btn_watch"
+              class="w-8 h-8 bg-bg-btn text-white rounded-md cursor-pointer font-semibold transition duration-200"
+            >
+              <i class="fa-solid fa-minus"></i>
+            </button>
+            <!-- ? show the number of items -->
+            <span
+              id="number_of_items_watch"
+              class="text-center text-text-silver font-semibold min-w-9.75"
+              >1</span
+            >
+            <!--? increase price btn -->
+            <button
+              id="increase_btn_watch"
+              class="w-8 h-8 bg-bg-btn text-white rounded-md cursor-pointer font-semibold transition duration-200"
+            >
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <!-- ? the totale price section -->
+          <div
+            id="totale_price_watch"
+            class="text-text-blue text-lg font-bold text-right min-w-20"
+          >
+            $199.99
+          </div>
+          <!-- ---------------- -->
+          <!-- ! the remove btn  -->
+          <button
+            id="remove_btn_watch"
+            class="bg-bg-red w-9 h-9 text-text-pink rounded-lg cursor-pointer text-2xl font-semibold"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <!--todo 3rd section -->
+        <div
+          id="Shoes"
+          class="flex gap-5.25 p-5 rounded-xl border border-border bg-bg-dark items-center"
+        >
+          <img
+            class="w-25 h-25 rounded-lg"
+            src="./public/Shoes.jfif"
+            alt="Wireless Headphones"
+          />
+          <!-- ------------------ -->
+          <!--? name & price items -->
+          <div class="flex-1">
+            <h3 class="text-lg text-text-silver font-bold mb-2">Shoes</h3>
+            <p id="price_of_Shoes" class="text-text-price text-[14px]">
+              $19.99
+            </p>
+          </div>
+          <!-- ----------------- -->
+          <!--? increase & decrease section -->
+          <div
+            class="flex items-center gap-3 p-2 rounded-lg bg-bg-light border border-border"
+          >
+            <!--? decrease price btn -->
+            <button
+              id="decrease_btn_Shoes"
+              class="w-8 h-8 bg-bg-btn text-white rounded-md cursor-pointer font-semibold transition duration-200"
+            >
+              <i class="fa-solid fa-minus"></i>
+            </button>
+            <!-- ? show the number of items -->
+            <span
+              id="number_of_items_Shoes"
+              class="text-center text-text-silver font-semibold min-w-9.75"
+              >1</span
+            >
+            <!--? increase price btn -->
+            <button
+              id="increase_btn_Shoes"
+              class="w-8 h-8 bg-bg-btn text-white rounded-md cursor-pointer font-semibold transition duration-200"
+            >
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <!-- ? the totale price section -->
+          <div
+            id="totale_price_Shoes"
+            class="text-text-blue text-lg font-bold text-right min-w-20"
+          >
+            $199.99
+          </div>
+          <!-- ---------------- -->
+          <!-- ! the remove btn  -->
+          <button
+            id="remove_btn_Shoes"
+            class="bg-bg-red w-9 h-9 text-text-pink rounded-lg cursor-pointer text-2xl font-semibold"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      </main>
+      <footer class="p-6 bg-bg-dark rounded-xl border border-border">
+        <div class="flex justify-between mb-4 text-text-price">
+          <span>Subtotal</span><span id="Subtotal"></span>
+        </div>
+        <div class="flex justify-between pb-4 text-text-price border-b border-b-border-buttom">
+          <span>Shipping</span><span>$10.00</span>
+        </div>
+        <div class="flex justify-between text-[20px] font-bold text-text-blue mt-4 mb-6">
+          <span>Total</span>
+          <span id="total"></span>
+        </div>
+        <button class="text-text-silver font-bold rounded-[10px] cursor-pointer bg-bg-btn w-full p-4">Checkout</button>
+
+
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
